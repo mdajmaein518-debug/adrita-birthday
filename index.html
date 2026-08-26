@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Adrita ❤️</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  min-height:100vh;
+  overflow:hidden;
+  font-family:Arial,sans-serif;
+  background:#080014;
+  color:white;
+}
+
+body:before{
+  content:"";
+  position:fixed;
+  width:500px;
+  height:500px;
+  top:-220px;
+  left:-220px;
+  background:radial-gradient(circle,#8b35ff70,transparent 65%);
+  animation:glow 6s infinite alternate;
+}
+
+body:after{
+  content:"";
+  position:fixed;
+  width:500px;
+  height:500px;
+  right:-220px;
+  bottom:-220px;
+  background:radial-gradient(circle,#ff2d9560,transparent 65%);
+  animation:glow2 7s infinite alternate;
+}
+
+@keyframes glow{
+  to{transform:translate(180px,180px);}
+}
+
+@keyframes glow2{
+  to{transform:translate(-150px,-150px);}
+}
+
+#stars{
+  position:fixed;
+  inset:0;
+}
+
+.star{
+  position:absolute;
+  width:3px;
+  height:3px;
+  border-radius:50%;
+  background:white;
+  animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+  from{opacity:.15;}
+  to{
+    opacity:1;
+    transform:scale(1.7);
+  }
+}
+
+.container{
+  position:relative;
+  z-index:5;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:18px;
+}
+
+.card{
+  width:100%;
+  max-width:395px;
+  max-height:94vh;
+  overflow-y:auto;
+  padding:32px 23px;
+  text-align:center;
+  border-radius:30px;
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.18);
+  backdrop-filter:blur(15px);
+  box-shadow:0 0 45px rgba(255,0,150,.2);
+  animation:appear 1.2s ease;
+}
+
+.card::-webkit-scrollbar{
+  display:none;
+}
+
+@keyframes appear{
+  from{
+    opacity:0;
+    transform:scale(.7) translateY(40px);
+  }
+  to{
+    opacity:1;
+    transform:scale(1) translateY(0);
+  }
+}
+
+.gift{
+  font-size:75px;
+  animation:float 2s infinite ease-in-out;
+  margin-bottom:18px;
+}
+
+@keyframes float{
+  0%,100%{
+    transform:translateY(0) rotate(-3deg);
+  }
+  50%{
+    transform:translateY(-12px) rotate(3deg);
+  }
+}
+
+.small{
+  font-size:13px;
+  letter-spacing:3px;
+  color:#e5c8ff;
+  margin-bottom:18px;
+}
+
+h1{
+  font-size:34px;
+  line-height:1.2;
+  margin-bottom:18px;
+  background:linear-gradient(
+    90deg,
+    #fff,
+    #ff9edc,
+    #d5adff,
+    #fff
+  );
+  background-size:300%;
+  -webkit-background-clip:text;
+  color:transparent;
+  animation:shine 4s linear infinite;
+}
+
+@keyframes shine{
+  to{background-position:300%;}
+}
+
+.message{
+  color:#ddd;
+  line-height:1.8;
+  font-size:16px;
+  margin-bottom:25px;
+}
+
+button{
+  border:0;
+  padding:16px 28px;
+  border-radius:50px;
+  color:white;
+  font-size:16px;
+  font-weight:bold;
+  background:linear-gradient(90deg,#ff2d95,#8b35ff);
+  box-shadow:0 0 25px #ff2d9560;
+}
+
+button:active{
+  transform:scale(.92);
+}
+
+/* PHOTO */
+
+.photo{
+  width:165px;
+  height:165px;
+  border-radius:50%;
+  margin:20px auto;
+  border:4px solid white;
+  background:rgba(255,255,255,.08);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+  box-shadow:
+    0 0 20px #ff4baa,
+    0 0 50px #8b35ff;
+  animation:photoGlow 2s infinite alternate;
+}
+
+.photo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+@keyframes photoGlow{
+  to{
+    box-shadow:
+      0 0 35px #ff4baa,
+      0 0 75px #8b35ff;
+  }
+}
+
+/* CAKE */
+
+.cake{
+  font-size:85px;
+  animation:cake 2s infinite ease-in-out;
+}
+
+@keyframes cake{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-10px);}
+}
+
+/* TYPING */
+
+.typing{
+  white-space:pre-line;
+  text-align:left;
+  color:#eee;
+  line-height:1.9;
+  font-size:15px;
+}
+
+.cursor{
+  display:inline-block;
+  width:2px;
+  height:18px;
+  background:white;
+  animation:blink .7s infinite;
+}
+
+@keyframes blink{
+  50%{opacity:0;}
+}
+
+/* FINAL MESSAGE */
+
+.finalMessage{
+  margin-top:25px;
+  padding:18px;
+  border-radius:20px;
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.15);
+  font-size:16px;
+  line-height:1.7;
+  animation:finalIn 2s ease;
+}
+
+@keyframes finalIn{
+  from{
+    opacity:0;
+    transform:translateY(25px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+
+.heart{
+  font-size:48px;
+  animation:heart 1.2s infinite;
+}
+
+@keyframes heart{
+  50%{transform:scale(1.25);}
+}
+
+/* BALLOONS */
+
+.balloon{
+  position:fixed;
+  bottom:-100px;
+  font-size:55px;
+  z-index:2;
+  animation:rise 7s linear forwards;
+}
+
+@keyframes rise{
+  0%{
+    transform:translateY(0) rotate(0);
+    opacity:0;
+  }
+
+  10%{
+    opacity:1;
+  }
+
+  100%{
+    transform:translateY(-120vh) rotate(20deg);
+    opacity:0;
+  }
+}
+
+/* CONFETTI */
+
+.confetti{
+  position:fixed;
+  top:-20px;
+  width:8px;
+  height:14px;
+  z-index:10;
+  animation:fall 4s linear forwards;
+}
+
+@keyframes fall{
+  to{
+    transform:translateY(110vh) rotate(720deg);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<div class="container">
+
+<div class="card" id="card">
+
+  <div class="gift">🎁</div>
+
+  <div class="small">
+    A LITTLE SURPRISE FOR YOU
+  </div>
+
+  <h1>
+    Something Special<br>
+    Is Waiting For You ✨
+  </h1>
+
+  <p class="message">
+    This little surprise was made
+    especially for <b>Adrita</b> ❤️
+  </p>
+
+  <button onclick="openSurprise()">
+    OPEN SURPRISE 🎁
+  </button>
+
+</div>
+
+</div>
+
+<script>
+
+/* STARS */
+
+const stars=document.getElementById("stars");
+
+for(let i=0;i<90;i++){
+
+  const s=document.createElement("div");
+
+  s.className="star";
+
+  s.style.left=Math.random()*100+"%";
+  s.style.top=Math.random()*100+"%";
+
+  s.style.animationDelay=
+    Math.random()*2+"s";
+
+  stars.appendChild(s);
+}
+
+
+/* OPEN SURPRISE */
+
+function openSurprise(){
+
+  const card=document.getElementById("card");
+
+  card.innerHTML=`
+
+    <div class="gift">
+      💝
+    </div>
+
+    <div class="small">
+      THIS IS JUST FOR YOU ✨
+    </div>
+
+    <h1>
+      Adrita ❤️
+    </h1>
+
+    <p class="message">
+      Someone wanted to make
+      your special day a little
+      more beautiful. 🥰
+      <br><br>
+      Are you ready?
+    </p>
+
+    <button onclick="birthdayPage()">
+      YES, SHOW ME 💖
+    </button>
+
+  `;
+}
+
+
+/* BIRTHDAY PAGE */
+
+function birthdayPage(){
+
+  const card=document.getElementById("card");
+
+  card.innerHTML=`
+
+    <div class="cake">
+      🎂
+    </div>
+
+    <div class="small">
+      30 AUGUST ✨
+    </div>
+
+    <h1>
+      HAPPY<br>
+      BIRTHDAY<br>
+      ADRITA! 💖
+    </h1>
+
+    <div class="photo">
+
+      <img
+        src="adrita.jpg"
+        alt="Adrita"
+      >
+
+    </div>
+
+    <p class="message">
+      Today is your special day.
+      <br>
+      So here is a little surprise
+      made especially for you. ❤️
+    </p>
+
+    <button onclick="showStory()">
+      A MESSAGE FOR YOU 💌
+    </button>
+
+  `;
+
+  createBalloons();
+  createConfetti();
+}
+
+
+/* TWO YEAR STORY */
+
+function showStory(){
+
+  const card=document.getElementById("card");
+
+  card.innerHTML=`
+
+    <div class="heart">
+      ❤️
+    </div>
+
+    <div class="small">
+      TWO BEAUTIFUL YEARS ✨
+    </div>
+
+    <h1>
+      For Adrita
+    </h1>
+
+    <div class="typing">
+      <span id="typedText"></span>
+      <span class="cursor"></span>
+    </div>
+
+    <div id="finalBox"></div>
+
+  `;
+
+  const text=
+`দুই বছর আগে শুরু হওয়া
+এই সুন্দর পথচলার প্রতিটা মুহূর্ত
+আমার কাছে আজও অনেক special। ❤️
+
+এই দুই বছরে ছিল হাসি,
+ছিল অভিমান, ছিল ছোট বড়
+অনেক সুন্দর স্মৃতি।
+
+সময় যতই পার হোক,
+এই স্মৃতিগুলো আমার কাছে
+সবসময়ই বিশেষ হয়ে থাকবে।
+
+আজ তোমার জন্মদিনে আমার
+একটাই চাওয়া—
+
+তোমার জীবন যেন সবসময়
+হাসি, আনন্দ আর সুন্দর
+মুহূর্তে ভরে থাকে। ✨
+
+তোমার সব স্বপ্ন পূরণ হোক,
+তুমি সবসময় ভালো থেকো,
+আর তোমার মুখের সুন্দর
+হাসিটা যেন সবসময় থাকে। 🥰
+
+শুভ জন্মদিন, Adrita! 🎂❤️
+
+তোমার এই নতুন বছরটা
+হোক তোমার জীবনের
+সবচেয়ে সুন্দর বছরগুলোর
+একটি।`;
+
+  typeText(text);
+}
+
+
+/* TYPING EFFECT */
+
+function typeText(text){
+
+  const element=document.getElementById("typedText");
+
+  let index=0;
+
+  function type(){
+
+    if(index<text.length){
+
+      element.textContent+=text.charAt(index);
+
+      index++;
+
+      setTimeout(type,35);
+
+    }else{
+
+      setTimeout(showFinalMessage,1200);
+
+    }
+  }
+
+  type();
+}
+
+
+/* FINAL MESSAGE */
+
+function showFinalMessage(){
+
+  const box=document.getElementById("finalBox");
+
+  box.innerHTML=`
+
+    <div class="finalMessage">
+
+      <b>
+        This little surprise was made
+        specially for you, Adrita. ❤️✨
+      </b>
+
+    </div>
+
+    <div style="
+      margin-top:25px;
+      font-size:30px;
+    ">
+      🎂 ❤️ 🎈 ✨ 💝 ❤️ 🎂
+    </div>
+
+  `;
+
+  createConfetti();
+
+  setTimeout(function(){
+    createConfetti();
+  },2500);
+}
+
+
+/* BALLOONS */
+
+function createBalloons(){
+
+  for(let i=0;i<18;i++){
+
+    const b=document.createElement("div");
+
+    b.className="balloon";
+
+    b.innerText="🎈";
+
+    b.style.left=
+      Math.random()*100+"%";
+
+    b.style.animationDelay=
+      Math.random()*3+"s";
+
+    b.style.animationDuration=
+      (6+Math.random()*4)+"s";
+
+    document.body.appendChild(b);
+
+  }
+}
+
+
+/* CONFETTI */
+
+function createConfetti(){
+
+  for(let i=0;i<130;i++){
+
+    const c=document.createElement("div");
+
+    c.className="confetti";
+
+    c.style.left=
+      Math.random()*100+"%";
+
+    c.style.background=
+      `hsl(${Math.random()*360},90%,65%)`;
+
+    c.style.animationDelay=
+      Math.random()*2+"s";
+
+    document.body.appendChild(c);
+
+    setTimeout(function(){
+      c.remove();
+    },6000);
+
+  }
+}
+
+</script>
+
+</body>
+</html>
